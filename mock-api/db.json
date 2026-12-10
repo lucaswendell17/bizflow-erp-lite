@@ -1,0 +1,18 @@
+{
+  "customers": [
+    {
+      "id": "1",
+      "name": "Liffey Supplies Ltd",
+      "email": "accounts@liffey.example",
+      "vatNumber": "IE0000001A",
+      "active": true
+    },
+    {
+      "id": "2",
+      "name": "Galway Retail Co",
+      "email": "finance@galway.example",
+      "vatNumber": "IE0000002B",
+      "active": true
+    }
+  ]
+}
