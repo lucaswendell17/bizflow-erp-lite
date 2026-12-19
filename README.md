@@ -47,7 +47,7 @@ GitHub Actions runs the formatting check, lint, unit tests and production build 
 ## Roadmap
 
 - [x] M0: Project setup
-- [ ] M1: App shell and routing
+- [x] M1: App shell and routing
 - [ ] M2: Customers CRUD
 - [ ] M3: Authentication (JWT)
 - [ ] M4: Products and inventory

@@ -1,1 +1,19 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global theme */
+:root {
+  --color-primary: #0f5c4d;
+  --color-on-primary: #ffffff;
+  --color-surface: #f4f6f5;
+  --color-border: #d9dfdd;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #1c2321;
+}

@@ -1,0 +1,17 @@
+<header class="topbar">
+  <span class="brand">BizFlow ERP Lite</span>
+</header>
+
+<div class="body">
+  <nav class="sidebar" aria-label="Main navigation">
+    @for (item of navItems; track item.path) {
+      <a [routerLink]="item.path" routerLinkActive="active" ariaCurrentWhenActive="page">
+        {{ item.label }}
+      </a>
+    }
+  </nav>
+
+  <main class="content">
+    <router-outlet />
+  </main>
+</div>
